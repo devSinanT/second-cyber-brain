@@ -20,7 +20,9 @@ This repository contains the published journal entries. The underlying knowledge
 
 <!-- JOURNAL:START -->
 
-No entries published yet.
+| Entry | Title | Domain | Published |
+| --- | --- | --- | --- |
+| 001 | [001 - Where Does Trust End?](journal/2026/001-where-does-trust-end.md) | Security Foundations | 2026-12-20 |
 
 <!-- JOURNAL:END -->
 
